@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: asia-chaikhana-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: TG_TOKEN
+        value: 8729823095:AAHokR_uid3DjbMPBibMQ2TXP-SqP-oiWMw
+      - key: TG_CHAT
+        value: 7129749542
